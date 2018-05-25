@@ -1,1 +1,5 @@
-Welcome to the test-repository wiki!
+# Main Page
+
+Shows list of sub pages:
+* First page
+* Second page

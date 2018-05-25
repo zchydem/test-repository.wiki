@@ -1,5 +1,5 @@
 # Main Page
 
 Shows list of subpages:
-* First page: [Main page](https://github.com/zchydem/test-repository/wiki/Main-Page) 
+* First page: [Main page](Main-Page) 
 * Second page

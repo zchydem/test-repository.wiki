@@ -1,5 +1,5 @@
 # Main Page
 
-Shows list of sub pages:
-* First page
+Shows list of subpages:
+* First page 
 * Second page
